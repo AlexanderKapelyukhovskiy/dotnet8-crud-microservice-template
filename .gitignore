@@ -1,0 +1,21 @@
+# Build/IDE
+bin/
+obj/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (don't commit real ones)
+secrets.*.json
+
+/.vs/*
